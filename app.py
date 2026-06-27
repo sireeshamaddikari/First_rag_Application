@@ -1,33 +1,53 @@
-from ollama import chat
+import os
+import streamlit as st
+from dotenv import load_dotenv
+from mistralai.client import Mistral
 
-# Step 1: Read the document
-with open("company_policy.txt", "r") as file:
+# Load API Key
+load_dotenv()
+api_key = os.getenv("MISTRAL_API_KEY")
+
+client = Mistral(api_key=api_key)
+
+# Load Company Policy
+with open("company_policy.txt", "r", encoding="utf-8") as file:
     document = file.read()
 
-# Step 2: Split into chunks
+# Split into Chunks
 chunks = document.split("----------------------------------------")
 
-# Step 3: Ask the user
-question = input("Ask your question: ")
+# ---------------- UI ---------------- #
 
-context = ""
+st.set_page_config(
+    page_title="Company Policy Assistant",
+    page_icon="🤖"
+)
 
-# Step 4: Retrieve relevant chunk
-for chunk in chunks:
+st.title("🤖 Company Policy Assistant")
+st.write("Ask questions about the company policy.")
 
-    for word in question.lower().split():
+question = st.text_input("Ask your question")
 
-        if word in chunk.lower():
-            context += chunk + "\n"
-            break
+if st.button("Get Answer"):
 
-# Step 5: If nothing found
-if context == "":
-    print("No relevant information found.")
-    exit()
+    if question == "":
+        st.warning("Please enter a question.")
+        st.stop()
 
-# Step 6: Create Prompt
-prompt = f"""
+    context = ""
+
+    # Retrieve Matching Chunks
+    for chunk in chunks:
+        for word in question.lower().split():
+            if word in chunk.lower():
+                context += chunk + "\n"
+                break
+
+    if context == "":
+        st.error("No relevant information found.")
+        st.stop()
+
+    prompt = f"""
 You are an HR assistant.
 
 Answer ONLY using the context below.
@@ -38,22 +58,24 @@ Context:
 Question:
 {question}
 
-If the answer is not present in the context,
+If the answer is not available in the context,
 reply:
-"I don't know based on the document."
+
+I don't know based on the document.
 """
 
-# Step 7: Ask Ollama
-response = chat(
-    model="llama3.2",
-    messages=[
-        {
-            "role": "user",
-            "content": prompt
-        }
-    ]
-)
+    with st.spinner("Generating Answer..."):
 
-# Step 8: Print answer
-print("\nAnswer:\n")
-print(response.message.content)
+        response = client.chat.complete(
+            model="mistral-small-latest",
+            messages=[
+                {
+                    "role": "user",
+                    "content": prompt
+                }
+            ]
+        )
+
+    st.success("Answer")
+
+    st.write(response.choices[0].message.content)
