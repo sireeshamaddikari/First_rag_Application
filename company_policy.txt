@@ -1,0 +1,167 @@
+ABC Technologies Pvt. Ltd.
+Employee Handbook
+
+----------------------------------------
+Company Overview
+----------------------------------------
+
+ABC Technologies Pvt. Ltd. is a software development company specializing in AI, cloud computing, and web applications. Our mission is to build innovative products while maintaining a healthy work-life balance for our employees.
+
+----------------------------------------
+Working Hours
+----------------------------------------
+
+Office working hours are from 9:00 AM to 6:00 PM, Monday to Friday.
+
+Employees are expected to work 8 hours per day.
+
+Flexible working hours are available between 8:00 AM and 10:00 AM with manager approval.
+
+----------------------------------------
+Attendance
+----------------------------------------
+
+Employees must mark their attendance before 9:15 AM.
+
+Three late arrivals in a month will be considered as one half-day leave.
+
+----------------------------------------
+Leave Policy
+----------------------------------------
+
+Employees receive:
+
+- 20 Annual Leaves
+- 12 Sick Leaves
+- 10 Casual Leaves
+
+Unused annual leaves can be carried forward up to 10 days.
+
+Leave requests should be submitted at least two days in advance.
+
+Emergency leave can be applied through the HR portal.
+
+----------------------------------------
+Work From Home Policy
+----------------------------------------
+
+Employees may work from home two days per week.
+
+Employees working remotely must be available during office hours.
+
+Internet reimbursement of ₹1000 per month is provided for remote employees.
+
+----------------------------------------
+Salary Policy
+----------------------------------------
+
+Salary is credited on the last working day of every month.
+
+Employees receive annual performance-based increments.
+
+Income tax deductions follow government regulations.
+
+----------------------------------------
+Performance Review
+----------------------------------------
+
+Performance reviews are conducted twice a year.
+
+Employees are evaluated based on:
+
+- Technical Skills
+- Communication
+- Teamwork
+- Innovation
+- Problem Solving
+
+Outstanding employees receive performance bonuses.
+
+----------------------------------------
+Laptop Policy
+----------------------------------------
+
+Every employee receives a company laptop.
+
+Laptop replacement is available every three years.
+
+Any physical damage caused by negligence must be reported immediately.
+
+----------------------------------------
+Medical Benefits
+----------------------------------------
+
+Medical insurance is provided to all employees.
+
+Insurance also covers spouse and two dependent children.
+
+Employees receive annual health checkups free of cost.
+
+----------------------------------------
+Travel Policy
+----------------------------------------
+
+Employees traveling for business will receive:
+
+- Flight reimbursement
+- Hotel accommodation
+- Daily allowance
+
+Travel expenses must be submitted within seven days.
+
+----------------------------------------
+Code of Conduct
+----------------------------------------
+
+Employees should:
+
+- Maintain professional behavior.
+- Respect colleagues.
+- Follow company security policies.
+- Keep customer information confidential.
+- Avoid sharing company source code.
+
+Violation of security policies may lead to disciplinary action.
+
+----------------------------------------
+IT Security Policy
+----------------------------------------
+
+Employees must:
+
+- Use strong passwords.
+- Enable multi-factor authentication.
+- Lock systems when away from their desk.
+- Never share passwords.
+- Report phishing emails immediately.
+
+----------------------------------------
+Training Policy
+----------------------------------------
+
+Employees are encouraged to complete at least two technical certifications every year.
+
+The company sponsors approved certification programs.
+
+----------------------------------------
+Resignation Policy
+----------------------------------------
+
+Employees must provide a 60-day notice period before resignation.
+
+Knowledge transfer must be completed before the last working day.
+
+Company assets should be returned before the final settlement.
+
+----------------------------------------
+Contact Information
+----------------------------------------
+
+HR Email:
+hr@abctech.com
+
+IT Support:
+itsupport@abctech.com
+
+Emergency Contact:
+1800-123-456
